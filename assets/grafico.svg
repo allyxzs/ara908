@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f7efdb"/>
+<text x="40" y="44" font-family="Georgia,serif" font-size="24" fill="#3d2c17">ARA 908 · Semântica de brinquedo</text>
+<text x="40" y="72" font-family="monospace" font-size="14" fill="#6b5322">vizinhos de "gato" por cosseno de coocorrência (corpus de 39 frases, 116 palavras)</text>
+<rect x="40" y="105" width="740" height="40" rx="4" fill="#fffaf0" stroke="#c9b078"/>
+<text x="58" y="132" font-family="Georgia,serif" font-size="19" fill="#3d2c17">cachorro</text>
+<rect x="200" y="116" width="300" height="18" rx="9" fill="#8a5a2b"/>
+<text x="510" y="131" font-family="monospace" font-size="15" fill="#3d2c17">0.577</text>
+<rect x="40" y="157" width="740" height="40" rx="4" fill="#fffaf0" stroke="#c9b078"/>
+<text x="58" y="184" font-family="Georgia,serif" font-size="19" fill="#3d2c17">quintal</text>
+<rect x="200" y="168" width="245" height="18" rx="9" fill="#8a5a2b"/>
+<text x="455" y="183" font-family="monospace" font-size="15" fill="#3d2c17">0.471</text>
+<rect x="40" y="209" width="740" height="40" rx="4" fill="#fffaf0" stroke="#c9b078"/>
+<text x="58" y="236" font-family="Georgia,serif" font-size="19" fill="#3d2c17">dorme</text>
+<rect x="200" y="220" width="212" height="18" rx="9" fill="#8a5a2b"/>
+<text x="422" y="235" font-family="monospace" font-size="15" fill="#3d2c17">0.408</text>
+<rect x="40" y="261" width="740" height="40" rx="4" fill="#fffaf0" stroke="#c9b078"/>
+<text x="58" y="288" font-family="Georgia,serif" font-size="19" fill="#3d2c17">casa</text>
+<rect x="200" y="272" width="208" height="18" rx="9" fill="#8a5a2b"/>
+<text x="418" y="287" font-family="monospace" font-size="15" fill="#3d2c17">0.400</text>
+<rect x="40" y="313" width="740" height="40" rx="4" fill="#fffaf0" stroke="#c9b078"/>
+<text x="58" y="340" font-family="Georgia,serif" font-size="19" fill="#3d2c17">agua</text>
+<rect x="200" y="324" width="173" height="18" rx="9" fill="#8a5a2b"/>
+<text x="383" y="339" font-family="monospace" font-size="15" fill="#3d2c17">0.333</text>
+<text x="40" y="402" font-family="monospace" font-size="14" fill="#3d2c17">"banco" + sentou/praça/descansar → sentido [praca · arvore · estava · fica]</text>
+<text x="40" y="438" font-family="monospace" font-size="12" fill="#8a7a55">modelo de brinquedo, sem LLM · gerado por ./bin/ara908 grafico</text>
+</svg>
