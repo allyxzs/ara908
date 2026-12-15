@@ -1,0 +1,4 @@
+bin/.ara908-bin
+__pycache__/
+*.pyc
+.DS_Store
